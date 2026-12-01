@@ -1,0 +1,11 @@
+metric,units,baseline,compressor
+clock_target,ns,20,20
+clock_target,MHz,50,50
+floorplan_area,um2,18225,18225
+placed_design_area_report,um2,5916,6421
+routed_wire_length,um,14230,15209
+setup_worst_slack,ns,14.42,14.67
+hold_worst_slack,ns,0.70,0.51
+critical_period,ns,5.58,5.33
+estimated_fmax,MHz,179.06,187.66
+detailed_router_violations,count,0,0

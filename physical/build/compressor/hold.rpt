@@ -1,0 +1,31 @@
+Startpoint: _964_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _965_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock core_clk (rise edge)
+   0.41    0.41   clock network delay (propagated)
+   0.00    0.41 ^ _964_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.35    0.77 ^ _964_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.12    0.89 v _825_/X (sky130_fd_sc_hd__xor2_2)
+   0.08    0.96 ^ _826_/Y (sky130_fd_sc_hd__nand2_1)
+   0.13    1.09 ^ _836_/X (sky130_fd_sc_hd__a211o_1)
+   0.00    1.09 ^ _965_/D (sky130_fd_sc_hd__dfxtp_1)
+           1.09   data arrival time
+
+   0.00    0.00   clock core_clk (rise edge)
+   0.41    0.41   clock network delay (propagated)
+   0.20    0.61   clock uncertainty
+   0.00    0.61   clock reconvergence pessimism
+           0.61 ^ _965_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.03    0.58   library hold time
+           0.58   data required time
+---------------------------------------------------------
+           0.58   data required time
+          -1.09   data arrival time
+---------------------------------------------------------
+           0.51   slack (MET)
+
+

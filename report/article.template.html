@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><title>C5｜64 位元二值內積處理單元之實作與評估</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#182126;font-family:"Noto Serif CJK TC",serif;font-size:10.6pt;line-height:1.72}.page{width:210mm;height:297mm;position:relative;padding:15mm 16mm 15mm;break-after:page}.page:last-child{break-after:auto}.run{font:8pt 'Noto Sans CJK TC',sans-serif;letter-spacing:.45px;border-bottom:1px solid #303b40;padding:0 0 5px;color:#39484e;display:flex;justify-content:space-between}.foot{position:absolute;bottom:10mm;left:16mm;right:16mm;border-top:1px solid #7f8b8f;padding:3px 0 0;font:8pt 'Noto Sans CJK TC',sans-serif;text-align:right;color:#536169}.cols{display:grid;grid-template-columns:1fr 1fr;gap:7.5mm}.cols>div{min-width:0}p{margin:0 0 2.4mm;text-align:justify}h1,h2,h3{margin:0;color:#1b292f}h1{font-size:22pt;font-weight:700;line-height:1.38;text-align:center;margin:7mm auto 2mm}h2{font-size:16pt;line-height:1.4;margin:6mm 0 3.5mm;text-align:center}h3{font-size:10.5pt;margin:3mm 0 1.3mm}.lead{text-align:center;line-height:1.35;font-size:10.5pt;color:#465e66;margin:0 0 5mm}.abstract{border-block:1px solid #9caaad;padding:2.5mm 0;margin:0 0 3mm}.abstract p:last-child{margin-bottom:0}.eq{border-left:2px solid #82989c;padding-left:2mm;font-family:'Noto Sans CJK TC',sans-serif;font-size:9.3pt;line-height:1.5;margin:2.8mm 0}.caption{font:8.5pt/1.45 'Noto Sans CJK TC',sans-serif;display:block;text-align:center;color:#34474e;margin:1.2mm 0 3mm}table{border-collapse:collapse;width:100%;font:9pt/1.45 'Noto Sans CJK TC',sans-serif;margin:1.5mm 0 2.4mm;border-top:1.2px solid #263a43;border-bottom:1px solid #263a43}th,td{padding:1.25mm 1.4mm;text-align:left;vertical-align:top}th{border-bottom:1px solid #62727a;color:#233f4c;background:#eff2f3}tr+tr>td{border-top:.4px solid #dce1e1}img{max-width:100%}.wave{display:block;margin:0 auto;width:147mm}.layouts{display:flex;gap:7mm;justify-content:center}.layouts figure{margin:0;text-align:center;font-size:9pt}.layouts img{display:block;width:45mm;height:45mm;object-fit:contain}.plot{height:48mm;object-fit:contain;display:block;margin:0 auto}.refs p{padding-left:4mm;text-indent:-4mm;font-size:8.8pt;line-height:1.5}.small{font-size:9pt}.span{margin:2mm 0}.flow{border-block:1px solid #b3bfc2;padding:3mm 0;text-align:center;font:9pt/1.65 'Noto Sans CJK TC',sans-serif}.code,code{font-family:"Noto Sans Mono CJK TC",monospace;font-size:8pt;overflow-wrap:anywhere}a{color:#264f60;text-decoration:none}
+</style>
+<section class="page"><div class="run"><span>CS378 / IN320　CMOS VLSI</span><span>C5 技術報告草稿</span></div>
+<h1>64 位元二值內積處理單元之實作與評估</h1><p class="lead">加法鏈與壓縮器樹在 SKY130 標準元件製程的繞線後比較</p>
+<div class="abstract"><p><b>摘要—</b>本研究以組合式加法鏈和顯式批次正規化為基準，實作另一個使用 3:2 壓縮器及折疊門檻的 64 位元 XNOR–popcount 處理單元。兩者對 3,088 筆測試的輸出皆與 Python 逐項乘加參考層一致。在同一個 20 ns 時脈約束、SKY130 HD 典型角與版圖條件下，改良版繞線後的時序估計上限增加 $FREQD，元件面積增加 $AREAD。以 50 MHz 連續送入資料時，兩者均達等效 6.4 binary GOPS。活動資料估算的每次內積能量由 $ENB 變為 $ENC pJ，顯示這項架構變更的時序與資源代價可分別觀察。</p><p><b>關鍵詞—</b>二值神經網路、布林同或、位元計數、進位儲存加法、門檻折疊。</p></div>
+<div class="cols"><div>
+<h3>I.　研究問題</h3><p>二值神經網路推論把輸入與權重編碼為 +1 或 −1。同號相乘得 +1，異號相乘得 −1。一個 XNOR 先標出匹配位置，再由計數器累加。位元計數因此同時影響組合路徑深度與內部切換。</p>
+<p>本研究重現文獻所用的二值內積原語 [1]、[2]，將硬體邊界定在單一 64 維處理單元（PE）。比較的問題是：在固定輸出僅一位元的情況下，改變加總方式並把推論期常數移入整數門檻，實體設計後能取得多少時序收益，以及需要多少面積和能量？</p>
+<h3>A.　文獻與假設</h3><p>XNOR-Net [1] 由二值化輸入與濾波器建立近似卷積，完整網路尚涉及尺度與模型精度。XNOR Neural Engine [2] 將二值運算整合到硬體加速引擎。本研究關注已二值化的輸入與既定權重，固定推論期的仿射係數並檢查局部輸出的一致性。</p>
+</div><div>
+<h3>II.　資料與比較範圍</h3><p>每筆資料含 x、w 兩個 64 位元向量，並產生一個二值輸出。硬體兩版共用輸入與輸出暫存器。結果可連續每拍寫出一次。流程從可合成 RTL 到標準元件映射、放置、時脈樹、繞線、寄生萃取、靜態時序，以及利用閘級活動檔估算功耗。</p>
+<p>頻率測試使用同一份已繞線設計及萃取線路寄生。每個版本在實體設計階段皆以 50 MHz 為目標，同一頻率下的比較可隔離操作條件差異。文中另外列出由靜態時序推估的最高頻率，上限數值屬此角落與約束。</p>
+<h3>B.　品質與效能的定義</h3><p>驗證以 Python 的二值層為參考，品質指標為測試集合逐位相符率。效能以等效二值作業吞吐量表示，另外列出能量／內積，讓讀者可依自身的運算口徑比較。模型分類率與完整網路記憶體能耗在本實驗範圍以外。</p>
+</div></div><div class="foot">C5　／　1</div></section>
+<section class="page"><div class="run"><span>64 位元二值內積處理單元</span><span>資料路徑</span></div>
+<h2>III.　數值定義與微架構</h2><div class="cols"><div>
+<h3>A.　輸入的位元語意</h3><p>令 p 為 x 與 w 的相同位元數。64 個乘積中有 p 個 +1 與 64−p 個 −1，因此二值內積 d 可由計數直接得到。若所有位元均相同，d = +64；全部相異時 d = −64。d 為偶數且 p 的合法值恰有 65 種。</p>
+<div class="eq">p = popcount(XNOR(x,w))<br>d = p − (64 − p) = 2p − 64</div>
+<h3>B.　固定仿射與啟用判定</h3><p>在統計量凍結的推論期，批次正規化可寫成固定仿射函數。本研究選用 g = 3d − 6 示範推導。係數為本專案的設計參數。啟用規則取 y = 1 當且僅當 g ≥ 0，包含等於零的情形。</p>
+<div class="eq">3(2p − 64) − 6 ≥ 0<br>6p ≥ 198　⇔　p ≥ 33</div>
+<p>基準版以 7 位元無號計數涵蓋 0 到 64，用 9 位元有號中間值表示二倍計數（可達 128）及 d。仿射結果的範圍為 −198 到 +186，以 10 位元有號數計算。這些寬度讓運算極值經過加減與常數乘法時都可表示。</p>
+</div><div>
+<h3>C.　兩個組合核心</h3><p>基準版依序加上每個 XNOR 結果。其 RTL 表達 64 次單位元加法、內積、仿射與符號比較。綜合工具可重新組合邏輯，程式中的加法次數僅描述演算法。</p>
+<p>改良版將三個非負值 a、b、c 送入同一個壓縮單元，產生逐位 sum 與左移一位的 carry。每組並行處理，保留至下一層才相加。每層的剩餘一或兩個輸入原樣送入下一層。</p>
+<div class="eq">s = a ⊕ b ⊕ c<br>k = (a AND b) OR ((a ⊕ b) AND c)<br>a + b + c = s + 2k</div>
+<p>各層輸入字數依序為 64、43、29、20、14、10、7、5、4、3、2。最後對兩個 7 位元值做一次一般加法，再比較 p ≥ 33。所有中間值非負且每層總和恆等於 p，7 位元可保留各層合法值。</p>
+<h3>D.　暫存邊界</h3><p>共同包裝在上升緣擷取兩個 64 位元輸入並寫入前一筆結果。輸入到有效輸出的延遲為一拍，連續送入時的啟動間隔亦為一拍。沒有重置信號，模擬會將首筆暖機資料排除。</p>
+</div></div>
+<div class="flow"><b>基準路徑</b>　輸入暫存 → 64 路 XNOR → 加法鏈 → 內積、仿射、符號 → 輸出暫存<br><b>改良路徑</b>　輸入暫存 → 64 路 XNOR → 3:2 壓縮樹 → 最終加法、整數門檻 → 輸出暫存</div><div class="caption">圖 1　暫存邊界相同的兩條資料路徑。</div><div class="cols"><div><h3>E.　綜合後再檢查邏輯深度</h3><p>邏輯綜合允許常數傳遞與布林化簡，因此 3 倍常數乘法不必映射成乘法器。檢查最差路徑上的實際元件，才能分辨原始 RTL 方法對組合延遲的影響。</p></div><div><h3>F.　可重用的折疊條件</h3><p>若其他通道的固定仿射為 g = ad + b 且 a &gt; 0，則門檻可取 p ≥ ⌈(64a − b)/(2a)⌉。門檻需保留等號約定，並考慮超出 0 至 64 範圍時的常數輸出。</p></div></div>
+<div class="foot">C5　／　2</div></section>
+<section class="page"><div class="run"><span>64 位元二值內積處理單元</span><span>功能驗證</span></div><h2>IV.　參考層、門檻與週期驗證</h2>
+<div class="cols"><div><h3>A.　獨立參考模型</h3><p>參考模型逐一轉換 64 個位元為 ±1，再逐項相乘加總。固定八組權重即可形成八輸出通道的二值層。每一個結果經相同仿射規則得到一個期望位元，兩版 RTL 分別與此輸出逐筆比較。</p>
+<h3>B.　門檻附近的三個案例</h3><table><tr><th>匹配 p</th><th>內積 d</th><th>仿射 g</th><th>輸出 y</th></tr><tr><td>32</td><td>0</td><td>−6</td><td>0</td></tr><tr><td>33</td><td>2</td><td>0</td><td>1</td></tr><tr><td>34</td><td>4</td><td>6</td><td>1</td></tr></table><p>只將「≥」誤寫為「&gt;」便會使第 33 個匹配的判定錯誤。波形將本拍輸入與前一拍應輸出的結果對齊，用來定位門檻判斷與時序取樣是否一致。</p></div>
+<div><h3>C.　測試集合與覆蓋</h3><p>第一組對全部 65 種匹配數各產生 16 組不同的位置排列，共 1,040 筆。第二組為 1,024 筆隨機輸入與權重。第三組對 128 筆 64 位元輸入各測八個通道，共 1,024 筆。</p><p>使用固定種子 378，兩版各通過 3,088／3,088 比對。匹配數達 65／65 覆蓋；相同匹配數使用不同位元位置，可檢查多種接線與排列。此測試結果描述已執行的向量，其他輸入排列由資料路徑的代數推導支持。</p><h3>D.　閘級測試</h3><p>功耗測試另以固定的循環序列執行繞線後功能網表。先送入兩筆暖機資料，再於每拍檢查上一筆的預期結果並記錄活動。這可避免首筆未知的暫存初值影響統計。</p></div></div>
+<img class="wave" src="$BOUNDARY" alt="邊界測試的兩版本輸入、預期與實際輸出波形"><div class="caption">圖 2　暫存版的邊界向量。資料在上升緣擷取，輸出延後一拍。兩版在等於門檻時皆輸出 1。</div><div class="foot">C5　／　3</div></section>
+<section class="page"><div class="run"><span>64 位元二值內積處理單元</span><span>實體設計</span></div><h2>V.　從合成到實體版圖</h2>
+<div class="cols"><div><h3>A.　相同的實作條件</h3><p>Yosys 0.52 與 ABC 將兩個註冊版 PE 映射到 SKY130 HD 標準元件庫，OpenROAD 完成放置、時脈樹、時序修復與詳細繞線。固定晶粒為 135 × 135 µm，目標放置密度 50%。兩版沿用相同電源網路、繞線層及 floorplan。</p><p>使用 TT、1.80 V、25 °C 元件模型。時脈週期為 20 ns，時脈不確定度 0.20 ns，輸入／輸出延遲各 2 ns，輸入轉換時間 0.10 ns，輸出負載 10 fF。OpenRCX 萃取的 SPEF 提供寄生電阻與電容，STA 使用傳播式時脈。</p></div>
+<div><h3>B.　如何閱讀時序與面積</h3><p>表 I 列出已繞線實作。最小週期由 OpenROAD 根據最差暫存器路徑估算。以其內部未四捨五入的時序得到估算最高時脈。建立與保持裕量都以 ns 報告。固定晶粒尺寸時，元件面積才能顯示兩版的邏輯實際占用差異。</p><p>在兩條最差建立路徑上，基準版包含一串 XOR／XNOR 運算，再接 OR 家族閘。改良版路徑可見 XOR 與多個 MAJ3 多數決閘。這與壓縮運算的邏輯結構一致，且最終可達時序仍受實體連線影響。</p></div></div>
+<div class="caption">表 I　相同時脈約束下的硬體與靜態時序。除裕量以 ns 顯示外，變化量以基準版為分母。</div>
+<table><tr><th>指標</th><th>基準版</th><th>改良版</th><th>改良版變化</th></tr>$PHYS_ROWS</table>
+<div class="layouts"><figure><img src="$LAY0" alt="基準版 GDS"><figcaption>基準版</figcaption></figure><figure><img src="$LAY1" alt="改良版 GDS"><figcaption>改良版</figcaption></figure></div>
+<div class="caption">圖 3　相同比例的 GDS 輸出。實際訊號線長與元件面積列於表 I。</div><div class="foot">C5　／　4</div></section>
+<section class="page"><div class="run"><span>64 位元二值內積處理單元</span><span>功耗與吞吐量</span></div><h2>VI.　工作負載驅動的能量比較</h2>
+<div class="cols"><div><h3>A.　運算口徑</h3><p>每筆 64 維內積換算為 64 個二值乘加，每個乘加計兩個二值操作。時脈為 f MHz、且每拍接受一筆有效資料時，吞吐量為 0.128f binary GOPS。在 50 MHz 時，這代表每秒 5,000 萬次內積。</p><div class="eq">E<sub>dot</sub>（pJ）= P<sub>total</sub>（mW）× T（ns）<br>E<sub>op</sub>（fJ）= 1,000 × E<sub>dot</sub>／128</div></div>
+<div><h3>B.　功耗模型</h3><p>對同一組 128 筆輸入與八組權重，兩版各送入 1,024 筆操作。使用 Liberty 衍生的零延遲邏輯模型記錄閘級 VCD，再由 OpenSTA 以活動資料、萃取後 SPEF 及 Liberty 估算內部、翻轉與漏電功耗。50 MHz 的活動註記腳位為基準版 $PINB、改良版 $PINC 個。零延遲模型省略由傳播延遲引起的毛刺，數值屬模型估計。</p></div></div>
+<div class="caption">表 II　同一版圖改變操作週期的估算。GOPS 為該週期的目標值，建立時序通過才可達。後欄依序為基準版／改良版。</div>
+<table class="small"><tr><th>週期<br>ns</th><th>頻率<br>MHz</th><th>目標<br>GOPS</th><th>基準功耗<br>mW</th><th>改良功耗<br>mW</th><th>基準能量<br>pJ／內積</th><th>改良能量<br>pJ／內積</th><th>建立時序</th></tr>$POWER_ROWS</table>
+<img class="plot" src="$PLOT" alt="吞吐量與每次內積能量的關係"><div class="caption">圖 4　固定工作負載與相同版圖，改變時脈後的能量與吞吐量取捨。表 II 標出時序可行性。</div>
+<div class="cols"><div><h3>C.　標稱工作點</h3><p>在 5.5 ns，基準版建立裕量 −0.08 ns，改良版 +0.17 ns，故該工作點只有改良版通過。固定電壓和向量時，每拍能量近乎持平，功耗隨頻率增加。在 20 ns、6.4 binary GOPS 下，基準版估算功耗為 $PWB mW，改良版為 $PWC mW。對應 $EBITB 與 $EBITC fJ／二值操作。以整筆內積為單位，改良版能量$ETEXT $EABS。</p></div><div><h3>D.　時序與功耗的取捨</h3><p>整數門檻雖然簡化最後的啟用運算，壓縮樹仍會引入多組 XOR 與多數決運算。較多的線長、元件面積和內部切換，都可能增加每拍的能量。元件映射結果可支持此趨勢，個別因素的貢獻需分別替換加總或門檻實作才能量化。</p></div></div>
+<div class="foot">C5　／　5</div></section>
+<section class="page"><div class="run"><span>64 位元二值內積處理單元</span><span>討論與重現</span></div><h2>VII.　結論、適用範圍與實驗重現</h2>
+<div class="cols"><div><h3>A.　選用條件</h3><p>兩個版本都在固定的 50 MHz 目標下達到每拍一筆。若系統只要求此吞吐量，基準版的每次內積能量較低，且使用較少元件面積。若系統要求逼近此典型角的時序上限，改良版的估算上限為 $FMAX1 MHz，基準版為 $FMAX0 MHz。設計選擇取決於系統對頻率與能量的實際門檻。</p>
+<h3>B.　比較的限制</h3><p>一、固定仿射係數及單一門檻適用於本實驗定義的輸出通道。其他通道若採不同尺度、偏移、負斜率或不同等號規則，需要重新推導門檻與方向。</p><p>二、壓縮樹與門檻折疊是共同變動。若要隔離兩項修改的貢獻，後續可額外量測「加法鏈＋門檻」及「壓縮樹＋顯式仿射」的消融實驗。</p><p>三、所有功耗與時序資料來自單一典型角，並以特定資料轉換率與輸出負載為前提。文獻 [2] 的整體引擎、操作口徑、技術與量測對象均須另行對齊，才適合做絕對數字的跨系統比較。</p>
+<h3>C.　實體檢查範圍</h3><p>$SIGNOFF</p></div>
+<div><h3>D.　重現方式</h3><p>專案資源依階段保存。驗證先以 <code>verify/run.sh</code> 重建組合核心的 3,088 筆比對。使用 <code>demo/</code> 內的暫存版測試可重現門檻波形。</p><p>依 <code>physical/README.txt</code> 取得所需平台資料並設定環境變數。以 <code>physical/map.sh</code> 合成、<code>physical/route.sh</code> 進行實體設計與寄生萃取。各版本的 <code>route.log</code>、<code>setup.rpt</code>、<code>hold.rpt</code> 和 <code>slack.rpt</code> 可逐項對照表 I。</p><p>以 <code>power/run.sh</code> 的 routed 模式匯入繞線後網表與 SPEF，並用同一組輸入、相同週期取得兩版 VCD；以 <code>power/summary.csv</code> 對照表 II。GDS 與指定範圍的實體檢查由 <code>signoff/</code> 保存。</p>
+<h3>E.　驗收證據</h3><table><tr><th>驗收項目</th><th>證據</th></tr><tr><td>規格與邊界行為</td><td>p = 32、33、34 的對照與波形</td></tr><tr><td>實作與功能</td><td>兩份可合成 RTL、參考層與測試紀錄</td></tr><tr><td>效能與實體</td><td>STA、GDS、DRC／LVS 日誌與活動功耗</td></tr></table>
+<h3>參考文獻</h3><div class="refs"><p>[1] M. Rastegari, V. Ordonez, J. Redmon, and A. Farhadi, “XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks,” ECCV, 2016. <a href="https://doi.org/10.1007/978-3-319-46493-0_32">doi:10.1007/978-3-319-46493-0_32</a>.</p><p>[2] F. Conti, P. D. Schiavone, and L. Benini, “XNOR Neural Engine: A Hardware Accelerator IP for 21.6-fJ/op Binary Neural Network Inference,” IEEE Trans. Computer-Aided Design Integr. Circuits Syst., vol. 37, no. 11, 2018. <a href="https://doi.org/10.1109/TCAD.2018.2857019">doi:10.1109/TCAD.2018.2857019</a>.</p></div></div></div><div class="foot">C5　／　6</div></section></html>

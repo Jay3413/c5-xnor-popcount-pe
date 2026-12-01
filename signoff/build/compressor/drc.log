@@ -1,0 +1,6 @@
+Reading /workspace/work/C5/signoff/build/compressor/pe_registered.gds ..
+    0.0s DRC section
+    0.0s BEOL section
+   13.0s OFFGRID-ANGLES section
+   13.3s Writing report database: /workspace/work/C5/signoff/build/compressor/drc.lyrdb ..
+   13.3s Total violations: 0

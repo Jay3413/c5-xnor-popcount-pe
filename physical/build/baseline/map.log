@@ -1,0 +1,1053 @@
+
+-- Executing script file `build/baseline/map.ys' --
+
+1. Executing Liberty frontend: /workspace/work/setupsynth/sky130hd.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: ../rtl/pe_baseline.v
+Parsing Verilog input from `../rtl/pe_baseline.v' to AST representation.
+Generating RTLIL representation for module `\pe_baseline'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ../asic/pe_registered.v
+Parsing Verilog input from `../asic/pe_registered.v' to AST representation.
+Generating RTLIL representation for module `\pe_registered'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_baseline
+
+4.2. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_baseline
+Removed 0 unused modules.
+
+5. Executing SYNTH pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_baseline
+
+5.1.2. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_baseline
+Removed 0 unused modules.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 68 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pe_registered.$proc$../asic/pe_registered.v:9$72'.
+Creating decoders for process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\pe_baseline.\partial_count[0]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[1]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[2]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[3]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[4]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[5]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[6]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[7]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[8]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[9]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[10]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[11]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[12]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[13]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[14]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[15]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[16]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[17]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[18]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[19]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[20]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[21]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[22]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[23]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[24]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[25]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[26]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[27]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[28]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[29]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[30]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[31]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[32]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[33]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[34]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[35]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[36]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[37]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[38]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[39]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[40]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[41]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[42]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[43]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[44]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[45]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[46]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[47]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[48]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[49]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[50]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[51]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[52]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[53]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[54]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[55]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[56]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[57]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[58]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[59]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[60]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[61]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[62]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[63]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+No latch inferred for signal `\pe_baseline.\partial_count[64]' from process `\pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pe_registered.\y' using process `\pe_registered.$proc$../asic/pe_registered.v:9$72'.
+  created $dff cell `$procdff$73' with positive edge clock.
+Creating register for signal `\pe_registered.\x_q' using process `\pe_registered.$proc$../asic/pe_registered.v:9$72'.
+  created $dff cell `$procdff$74' with positive edge clock.
+Creating register for signal `\pe_registered.\w_q' using process `\pe_registered.$proc$../asic/pe_registered.v:9$72'.
+  created $dff cell `$procdff$75' with positive edge clock.
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `pe_registered.$proc$../asic/pe_registered.v:9$72'.
+Removing empty process `pe_baseline.$proc$../rtl/pe_baseline.v:0$7'.
+Cleaned up 0 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+Optimizing module pe_baseline.
+
+5.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module pe_baseline.
+<suppressed ~1 debug messages>
+
+5.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~1 debug messages>
+
+5.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 0 unused cells and 136 unused wires.
+<suppressed ~2 debug messages>
+
+5.6. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+5.7. Executing OPT pass (performing simple optimizations).
+
+5.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.7.9. Finished OPT passes. (There is nothing left to do.)
+
+5.8. Executing FSM pass (extract and optimize FSM).
+
+5.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+5.9. Executing OPT pass (performing simple optimizations).
+
+5.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.9.9. Finished OPT passes. (There is nothing left to do.)
+
+5.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$71 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$70 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$69 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$68 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$67 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$66 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$65 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$64 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$63 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$62 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$61 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$60 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$59 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$58 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$57 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$56 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$55 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$54 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$53 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$52 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$51 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$50 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$49 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$48 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$47 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$46 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$45 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$44 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$43 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$42 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$41 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$40 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$39 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$38 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$37 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$36 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$35 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$34 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$33 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$32 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$31 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$30 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$29 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$28 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$27 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$26 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$25 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$24 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$23 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$22 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$21 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$20 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$19 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$18 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$17 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$16 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$15 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$14 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$13 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$12 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$11 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$10 ($add).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$9 ($add).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$9 ($add).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.$add$../rtl/pe_baseline.v:14$9 ($add).
+Removed top 9 bits (of 10) from port B of cell pe_registered.$flatten\core.$ge$../rtl/pe_baseline.v:23$6 ($ge).
+Removed top 6 bits (of 10) from port B of cell pe_registered.$flatten\core.$sub$../rtl/pe_baseline.v:22$5 ($sub).
+Removed top 7 bits (of 10) from port A of cell pe_registered.$flatten\core.$mul$../rtl/pe_baseline.v:22$4 ($mul).
+Removed top 1 bits (of 9) from port B of cell pe_registered.$flatten\core.$sub$../rtl/pe_baseline.v:20$3 ($sub).
+Converting cell pe_registered.$flatten\core.$sub$../rtl/pe_baseline.v:20$3 ($sub) from signed to unsigned.
+Removed top 1 bits (of 9) from port A of cell pe_registered.$flatten\core.$sub$../rtl/pe_baseline.v:20$3 ($sub).
+Removed top 1 bits (of 8) from port B of cell pe_registered.$flatten\core.$sub$../rtl/pe_baseline.v:20$3 ($sub).
+
+5.11. Executing PEEPOPT pass (run peephole optimizers).
+
+5.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module pe_registered:
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$10 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$11 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$12 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$13 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$14 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$15 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$16 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$17 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$18 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$19 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$20 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$21 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$22 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$23 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$24 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$25 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$26 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$27 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$28 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$29 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$30 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$31 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$32 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$33 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$34 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$35 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$36 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$37 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$38 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$39 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$40 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$41 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$42 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$43 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$44 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$45 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$46 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$47 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$48 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$49 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$50 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$51 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$52 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$53 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$54 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$55 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$56 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$57 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$58 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$59 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$60 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$61 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$62 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$63 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$64 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$65 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$66 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$67 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$68 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$69 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$70 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$71 ($add).
+  creating $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$9 ($add).
+  creating $macc model for $flatten\core.$mul$../rtl/pe_baseline.v:22$4 ($mul).
+  creating $macc model for $flatten\core.$sub$../rtl/pe_baseline.v:20$3 ($sub).
+  creating $macc model for $flatten\core.$sub$../rtl/pe_baseline.v:22$5 ($sub).
+  merging $macc model for $flatten\core.$mul$../rtl/pe_baseline.v:22$4 into $flatten\core.$sub$../rtl/pe_baseline.v:22$5.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$70 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$69 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$68 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$67 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$66 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$65 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$64 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$63 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$62 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$61 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$60 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$59 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$58 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$57 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$56 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$55 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$54 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$53 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$52 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$51 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$50 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$49 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$48 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$47 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$46 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$45 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$44 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$43 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$42 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$41 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$40 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$39 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$38 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$37 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$36 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$35 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$34 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$33 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$32 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$31 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$30 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$29 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$28 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$27 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$26 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$25 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$24 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$23 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$22 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$21 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$20 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$19 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$18 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$17 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$16 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$15 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$14 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$13 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$12 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$11 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  merging $macc model for $flatten\core.$add$../rtl/pe_baseline.v:14$10 into $flatten\core.$add$../rtl/pe_baseline.v:14$71.
+  creating $alu model for $macc $flatten\core.$add$../rtl/pe_baseline.v:14$9.
+  creating $alu model for $macc $flatten\core.$sub$../rtl/pe_baseline.v:20$3.
+  creating $macc cell for $flatten\core.$add$../rtl/pe_baseline.v:14$71: $auto$alumacc.cc:365:replace_macc$77
+  creating $macc cell for $flatten\core.$sub$../rtl/pe_baseline.v:22$5: $auto$alumacc.cc:365:replace_macc$78
+  creating $alu model for $flatten\core.$ge$../rtl/pe_baseline.v:23$6 ($ge): new $alu
+  creating $alu cell for $flatten\core.$ge$../rtl/pe_baseline.v:23$6: $auto$alumacc.cc:495:replace_alu$80
+  creating $alu cell for $flatten\core.$sub$../rtl/pe_baseline.v:20$3: $auto$alumacc.cc:495:replace_alu$95
+  creating $alu cell for $flatten\core.$add$../rtl/pe_baseline.v:14$9: $auto$alumacc.cc:495:replace_alu$98
+  created 3 $alu and 2 $macc cells.
+
+5.14. Executing SHARE pass (SAT-based resource sharing).
+
+5.15. Executing OPT pass (performing simple optimizations).
+
+5.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~3 debug messages>
+
+5.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 62 unused cells and 68 unused wires.
+<suppressed ~125 debug messages>
+
+5.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.15.16. Finished OPT passes. (There is nothing left to do.)
+
+5.16. Executing MEMORY pass.
+
+5.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.18. Executing OPT pass (performing simple optimizations).
+
+5.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~2 debug messages>
+
+5.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 5 unused cells and 6 unused wires.
+<suppressed ~6 debug messages>
+
+5.18.5. Finished fast OPT passes.
+
+5.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+5.20. Executing OPT pass (performing simple optimizations).
+
+5.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.20.6. Executing OPT_SHARE pass.
+
+5.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.20.10. Finished OPT passes. (There is nothing left to do.)
+
+5.21. Executing TECHMAP pass (map to technology primitives).
+
+5.21.1. Executing Verilog-2005 frontend: /workspace/work/setupsynth/local/usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/work/setupsynth/local/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+5.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \core.partial_count[2] [1:0] (2 bits, unsigned)
+  add \core.match_bits [63] (1 bits, unsigned)
+  add \core.match_bits [62] (1 bits, unsigned)
+  add \core.match_bits [61] (1 bits, unsigned)
+  add \core.match_bits [60] (1 bits, unsigned)
+  add \core.match_bits [59] (1 bits, unsigned)
+  add \core.match_bits [58] (1 bits, unsigned)
+  add \core.match_bits [57] (1 bits, unsigned)
+  add \core.match_bits [56] (1 bits, unsigned)
+  add \core.match_bits [55] (1 bits, unsigned)
+  add \core.match_bits [54] (1 bits, unsigned)
+  add \core.match_bits [53] (1 bits, unsigned)
+  add \core.match_bits [52] (1 bits, unsigned)
+  add \core.match_bits [51] (1 bits, unsigned)
+  add \core.match_bits [50] (1 bits, unsigned)
+  add \core.match_bits [49] (1 bits, unsigned)
+  add \core.match_bits [48] (1 bits, unsigned)
+  add \core.match_bits [47] (1 bits, unsigned)
+  add \core.match_bits [46] (1 bits, unsigned)
+  add \core.match_bits [45] (1 bits, unsigned)
+  add \core.match_bits [44] (1 bits, unsigned)
+  add \core.match_bits [43] (1 bits, unsigned)
+  add \core.match_bits [42] (1 bits, unsigned)
+  add \core.match_bits [41] (1 bits, unsigned)
+  add \core.match_bits [40] (1 bits, unsigned)
+  add \core.match_bits [39] (1 bits, unsigned)
+  add \core.match_bits [38] (1 bits, unsigned)
+  add \core.match_bits [37] (1 bits, unsigned)
+  add \core.match_bits [36] (1 bits, unsigned)
+  add \core.match_bits [35] (1 bits, unsigned)
+  add \core.match_bits [34] (1 bits, unsigned)
+  add \core.match_bits [33] (1 bits, unsigned)
+  add \core.match_bits [32] (1 bits, unsigned)
+  add \core.match_bits [31] (1 bits, unsigned)
+  add \core.match_bits [30] (1 bits, unsigned)
+  add \core.match_bits [29] (1 bits, unsigned)
+  add \core.match_bits [28] (1 bits, unsigned)
+  add \core.match_bits [27] (1 bits, unsigned)
+  add \core.match_bits [26] (1 bits, unsigned)
+  add \core.match_bits [25] (1 bits, unsigned)
+  add \core.match_bits [24] (1 bits, unsigned)
+  add \core.match_bits [23] (1 bits, unsigned)
+  add \core.match_bits [22] (1 bits, unsigned)
+  add \core.match_bits [21] (1 bits, unsigned)
+  add \core.match_bits [20] (1 bits, unsigned)
+  add \core.match_bits [19] (1 bits, unsigned)
+  add \core.match_bits [18] (1 bits, unsigned)
+  add \core.match_bits [17] (1 bits, unsigned)
+  add \core.match_bits [16] (1 bits, unsigned)
+  add \core.match_bits [15] (1 bits, unsigned)
+  add \core.match_bits [14] (1 bits, unsigned)
+  add \core.match_bits [13] (1 bits, unsigned)
+  add \core.match_bits [12] (1 bits, unsigned)
+  add \core.match_bits [11] (1 bits, unsigned)
+  add \core.match_bits [10] (1 bits, unsigned)
+  add \core.match_bits [9] (1 bits, unsigned)
+  add \core.match_bits [8] (1 bits, unsigned)
+  add \core.match_bits [7] (1 bits, unsigned)
+  add \core.match_bits [6] (1 bits, unsigned)
+  add \core.match_bits [5] (1 bits, unsigned)
+  add \core.match_bits [4] (1 bits, unsigned)
+  add \core.match_bits [3] (1 bits, unsigned)
+  add \core.match_bits [2] (1 bits, unsigned)
+  packed 31 (31) bits / 31 words into adder tree
+  add { \core.dot [8:6] \core.partial_count[64] [4:0] 1'0 } * 3'011 (9x3 bits, signed)
+  add 10'1111111010 (10 bits, unsigned)
+Using template $paramod$7b16819b516a037d220ff7463dffc76498bbb23b\_90_alu for cells of type $alu.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001010 for cells of type $fa.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod$dbcdc7e8aa1a4080cea2deda6fdc8772064f4d90\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod$484d51534650924b7ed4c69e46eed3a56904771f\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~990 debug messages>
+
+5.22. Executing OPT pass (performing simple optimizations).
+
+5.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~347 debug messages>
+
+5.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+5.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 22 unused cells and 466 unused wires.
+<suppressed ~23 debug messages>
+
+5.22.5. Finished fast OPT passes.
+
+5.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pe_registered'. Setting top module to pe_registered.
+
+5.23.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+
+5.23.2. Analyzing design hierarchy..
+Top module:  \pe_registered
+Removed 0 unused modules.
+
+5.24. Printing statistics.
+
+=== pe_registered ===
+
+   Number of wires:                218
+   Number of wire bits:           1182
+   Number of public wires:          18
+   Number of public wire bits:     508
+   Number of ports:                  4
+   Number of port bits:            130
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                675
+     $_AND_                        169
+     $_DFF_P_                      129
+     $_NOT_                         81
+     $_OR_                          76
+     $_XOR_                        219
+     $scopeinfo                      1
+
+5.25. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+6. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+6.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\pe_registered':
+  mapped 129 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+7. Executing ABC pass (technology mapping using ABC).
+
+7.1. Extracting gate netlist of module `\pe_registered' to `<abc-temp-dir>/input.blif'..
+Extracted 545 gates and 673 wires to a netlist network with 128 inputs and 1 outputs.
+
+7.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/work/setupsynth/sky130hd.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.16 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/workspace/work/setupsynth/sky130hd.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.21 sec
+ABC: Memory =   19.81 MB. Time =     0.21 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+7.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       34
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       83
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__xor3_1 cells:       13
+ABC RESULTS:        internal signals:      544
+ABC RESULTS:           input signals:      128
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8. Executing HILOMAP pass (mapping to constant drivers).
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+10. Printing statistics.
+
+=== pe_registered ===
+
+   Number of wires:                622
+   Number of wire bits:           1586
+   Number of public wires:          18
+   Number of public wire bits:     508
+   Number of ports:                  4
+   Number of port bits:            130
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                406
+     $scopeinfo                      1
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21o_1         1
+     sky130_fd_sc_hd__a21oi_1        8
+     sky130_fd_sc_hd__a22oi_1        1
+     sky130_fd_sc_hd__and2_0         6
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__clkinv_1      12
+     sky130_fd_sc_hd__conb_1         2
+     sky130_fd_sc_hd__dfxtp_1      129
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      1
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      7
+     sky130_fd_sc_hd__maj3_1        34
+     sky130_fd_sc_hd__mux2i_1        2
+     sky130_fd_sc_hd__nand2_1       17
+     sky130_fd_sc_hd__nand2b_1       5
+     sky130_fd_sc_hd__nor2_1        15
+     sky130_fd_sc_hd__nor2b_1        1
+     sky130_fd_sc_hd__nor3_1         3
+     sky130_fd_sc_hd__nor3b_1        1
+     sky130_fd_sc_hd__o211ai_1       1
+     sky130_fd_sc_hd__o21a_1         3
+     sky130_fd_sc_hd__o21ai_0        5
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__or3_1          1
+     sky130_fd_sc_hd__xnor2_1       83
+     sky130_fd_sc_hd__xnor3_1       19
+     sky130_fd_sc_hd__xor2_1        32
+     sky130_fd_sc_hd__xor3_1        13
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\pe_registered': 5144.934400
+     of which used for sequential elements: 2582.476800 (50.19%)
+
+11. Executing Verilog backend.
+Dumping module `\pe_registered'.
+
+End of script. Logfile hash: 6a4175ce38, CPU: user 0.44s system 0.13s, MEM: 42.29 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 50% 1x abc (0 sec), 17% 2x read_liberty (0 sec), ...

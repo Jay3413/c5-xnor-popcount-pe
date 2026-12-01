@@ -1,0 +1,3 @@
+variant,gds_sha256,default_drc_markers,extended_drc_markers,extended_drc_categories,lvs_match,mapped_vs_routed_equivalence
+baseline,4cce43c0b3b3a9b7e069bc908aebe5f50e32ec01326af987e2f6882dfd4e9dbe,0,0,381,True,True
+compressor,58274e727f3564899c8fe153a726cde9dba45fcaf90b5a6a8b98e85ed25d6a9b,0,0,381,True,True

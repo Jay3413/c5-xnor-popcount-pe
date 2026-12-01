@@ -1,0 +1,6 @@
+create_clock -name core_clk -period 20.0 [get_ports clk]
+set_clock_uncertainty 0.20 [get_clocks core_clk]
+set_input_delay -clock core_clk 2.0 [get_ports {x[*] w[*]}]
+set_input_transition 0.10 [get_ports {x[*] w[*]}]
+set_output_delay -clock core_clk 2.0 [get_ports y]
+set_load 0.01 [get_ports y]

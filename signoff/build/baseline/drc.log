@@ -1,0 +1,6 @@
+Reading /workspace/work/C5/signoff/build/baseline/pe_registered.gds ..
+    0.0s DRC section
+    0.0s BEOL section
+   12.5s OFFGRID-ANGLES section
+   12.7s Writing report database: /workspace/work/C5/signoff/build/baseline/drc.lyrdb ..
+   12.7s Total violations: 0

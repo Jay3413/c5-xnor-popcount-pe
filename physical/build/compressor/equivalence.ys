@@ -1,0 +1,24 @@
+read_liberty -ignore_miss_func -ignore_miss_dir -ignore_miss_data_latch "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog build/compressor/mapped.v build/compressor/mapped_ports.v
+hierarchy -check -top ports
+flatten
+proc
+opt -full
+check -assert
+rename ports mapped
+design -stash mapped
+read_liberty -ignore_miss_func -ignore_miss_dir -ignore_miss_data_latch "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog build/compressor/routed.v build/compressor/routed_ports.v
+hierarchy -check -top ports
+flatten
+proc
+opt -full
+check -assert
+rename ports routed
+design -stash routed
+design -copy-from mapped mapped
+design -copy-from routed routed
+miter -equiv -flatten mapped routed compare
+hierarchy -top compare
+opt_clean
+sat -verify -tempinduct -seq 2 -maxsteps 4 -prove trigger 0 -show-ports compare

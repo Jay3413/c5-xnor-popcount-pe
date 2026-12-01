@@ -1,0 +1,1663 @@
+
+-- Executing script file `build/compressor/map.ys' --
+
+1. Executing Liberty frontend: /workspace/work/setupsynth/sky130hd.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: ../rtl/pe_compressor.v
+Parsing Verilog input from `../rtl/pe_compressor.v' to AST representation.
+Generating RTLIL representation for module `\pe_csa_layer'.
+Generating RTLIL representation for module `\pe_compressor'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ../asic/pe_registered.v
+Parsing Verilog input from `../asic/pe_registered.v' to AST representation.
+Generating RTLIL representation for module `\pe_registered'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_compressor
+Used module:         \pe_csa_layer
+Parameter 1 (\INPUTS) = 3
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 3
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011'.
+Parameter 1 (\INPUTS) = 4
+
+4.3. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 4
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100'.
+Parameter 1 (\INPUTS) = 5
+
+4.4. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 5
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101'.
+Parameter 1 (\INPUTS) = 7
+
+4.5. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 7
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111'.
+Parameter 1 (\INPUTS) = 10
+
+4.6. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 10
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010'.
+Parameter 1 (\INPUTS) = 14
+
+4.7. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 14
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110'.
+Parameter 1 (\INPUTS) = 20
+
+4.8. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 20
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100'.
+Parameter 1 (\INPUTS) = 29
+
+4.9. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 29
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101'.
+Parameter 1 (\INPUTS) = 43
+
+4.10. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 43
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011'.
+Parameter 1 (\INPUTS) = 64
+
+4.11. Executing AST frontend in derive mode using pre-parsed AST for module `\pe_csa_layer'.
+Parameter 1 (\INPUTS) = 64
+Generating RTLIL representation for module `$paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000'.
+
+4.12. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_compressor
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000
+
+4.13. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_compressor
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000
+Removing unused module `\pe_csa_layer'.
+Removed 1 unused modules.
+Mapping positional arguments of cell pe_compressor.s10 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011).
+Mapping positional arguments of cell pe_compressor.s9 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100).
+Mapping positional arguments of cell pe_compressor.s8 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101).
+Mapping positional arguments of cell pe_compressor.s7 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111).
+Mapping positional arguments of cell pe_compressor.s6 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010).
+Mapping positional arguments of cell pe_compressor.s5 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110).
+Mapping positional arguments of cell pe_compressor.s4 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100).
+Mapping positional arguments of cell pe_compressor.s3 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101).
+Mapping positional arguments of cell pe_compressor.s2 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011).
+Mapping positional arguments of cell pe_compressor.s1 ($paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000).
+
+5. Executing SYNTH pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_compressor
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000
+
+5.1.2. Analyzing design hierarchy..
+Top module:  \pe_registered
+Used module:     \pe_compressor
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011
+Used module:         $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000
+Removed 0 unused modules.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 3 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pe_registered.$proc$../asic/pe_registered.v:9$11'.
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pe_registered.\y' using process `\pe_registered.$proc$../asic/pe_registered.v:9$11'.
+  created $dff cell `$procdff$384' with positive edge clock.
+Creating register for signal `\pe_registered.\x_q' using process `\pe_registered.$proc$../asic/pe_registered.v:9$11'.
+  created $dff cell `$procdff$385' with positive edge clock.
+Creating register for signal `\pe_registered.\w_q' using process `\pe_registered.$proc$../asic/pe_registered.v:9$11'.
+  created $dff cell `$procdff$386' with positive edge clock.
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `pe_registered.$proc$../asic/pe_registered.v:9$11'.
+Cleaned up 0 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011.
+<suppressed ~14 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101.
+<suppressed ~9 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100.
+<suppressed ~6 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110.
+<suppressed ~4 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101.
+<suppressed ~1 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100.
+<suppressed ~1 debug messages>
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011.
+<suppressed ~1 debug messages>
+Optimizing module pe_registered.
+Optimizing module pe_compressor.
+Optimizing module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000.
+<suppressed ~21 debug messages>
+
+5.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000101011.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000011101.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000010100.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001110.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000001010.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000111.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000101.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000000000011.
+Deleting now unused module pe_compressor.
+Deleting now unused module $paramod\pe_csa_layer\INPUTS=s32'00000000000000000000000001000000.
+<suppressed ~11 debug messages>
+
+5.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 0 unused cells and 254 unused wires.
+<suppressed ~1 debug messages>
+
+5.6. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+5.7. Executing OPT pass (performing simple optimizations).
+
+5.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.7.9. Finished OPT passes. (There is nothing left to do.)
+
+5.8. Executing FSM pass (extract and optimize FSM).
+
+5.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+5.9. Executing OPT pass (performing simple optimizations).
+
+5.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.9.9. Finished OPT passes. (There is nothing left to do.)
+
+5.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$14 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s10.$or$../rtl/pe_compressor.v:17$15 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s10.$or$../rtl/pe_compressor.v:17$15 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s10.$or$../rtl/pe_compressor.v:17$15 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s10.$xor$../rtl/pe_compressor.v:18$16 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s9.$or$../rtl/pe_compressor.v:17$21 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s9.$or$../rtl/pe_compressor.v:17$21 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s9.$or$../rtl/pe_compressor.v:17$21 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s8.$or$../rtl/pe_compressor.v:17$27 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s8.$or$../rtl/pe_compressor.v:17$27 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s8.$or$../rtl/pe_compressor.v:17$27 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$33 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$33 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$33 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$39 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$39 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$or$../rtl/pe_compressor.v:17$39 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$45 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$45 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$45 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$57 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$57 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$57 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$51 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$51 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$or$../rtl/pe_compressor.v:17$51 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$55 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$55 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$55 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$56 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$56 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$56 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$63 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$63 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$63 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$69 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$69 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$69 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$75 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$75 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$75 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$81 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$81 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$or$../rtl/pe_compressor.v:17$81 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$79 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$79 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$79 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$87 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$87 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$87 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$93 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$93 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$93 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$99 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$99 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$99 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$117 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$117 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$117 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$105 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$105 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$105 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$116 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$116 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$116 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$111 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$111 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$or$../rtl/pe_compressor.v:17$111 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$115 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$115 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$115 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$123 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$123 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$123 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$165 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$165 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$165 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$129 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$129 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$129 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$135 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$135 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$135 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$171 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$171 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$171 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$141 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$141 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$141 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$170 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$170 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$170 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$147 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$147 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$147 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$169 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$169 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$169 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$153 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$153 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$153 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$159 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$159 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$or$../rtl/pe_compressor.v:17$159 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$163 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$163 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$163 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$164 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$164 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$164 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$177 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$177 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$177 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$183 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$183 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$183 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$189 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$189 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$189 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$255 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$255 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$255 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$195 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$195 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$195 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$254 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$254 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$254 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$201 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$201 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$201 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$253 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$253 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$253 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$207 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$207 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$207 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$213 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$213 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$213 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$219 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$219 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$219 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$225 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$225 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$225 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$249 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$249 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$249 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$231 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$231 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$231 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$248 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$248 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$248 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$237 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$237 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$237 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$247 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$247 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$247 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$243 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$243 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$243 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$259 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$259 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$259 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$260 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$261 ($or).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$261 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$261 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$262 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$264 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$264 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$264 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$265 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$265 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$265 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$266 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$266 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$266 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$267 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$267 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$267 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$268 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$268 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$268 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$382 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$270 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$270 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$270 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$271 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$271 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$271 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$272 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$272 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$272 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$273 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$273 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$273 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$274 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$274 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$274 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$381 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$381 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$381 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$276 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$276 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$276 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$277 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$277 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$277 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$278 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$278 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$278 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$279 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$279 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$279 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$280 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$280 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$280 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$380 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$380 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$380 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$282 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$282 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$282 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$283 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$283 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$283 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$284 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$284 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$284 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$285 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$285 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$285 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$286 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$286 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$286 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$379 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$379 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$379 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$288 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$288 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$288 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$289 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$289 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$289 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$290 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$290 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$290 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$291 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$291 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$291 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$292 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$292 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$292 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$378 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$378 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$378 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$294 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$294 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$294 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$295 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$295 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$295 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$296 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$296 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$296 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$297 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$297 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$297 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$298 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$298 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$298 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$364 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$300 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$300 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$300 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$301 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$301 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$301 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$302 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$302 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$302 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$303 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$303 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$303 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$304 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$304 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$304 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$376 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$306 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$306 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$306 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$307 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$307 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$307 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$308 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$308 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$308 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$309 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$309 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$309 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$310 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$310 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$310 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$375 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$375 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$375 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$312 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$312 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$312 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$313 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$313 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$313 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$314 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$314 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$314 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$315 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$315 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$315 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$316 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$316 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$316 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$374 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$374 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$374 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$318 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$318 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$318 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$319 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$319 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$319 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$320 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$320 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$320 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$321 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$321 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$321 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$322 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$322 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$322 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$373 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$373 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$373 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$324 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$324 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$324 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$325 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$325 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$325 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$326 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$326 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$326 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$327 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$327 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$327 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$328 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$328 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$328 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$372 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$372 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$372 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$330 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$330 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$330 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$331 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$331 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$331 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$332 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$332 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$332 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$333 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$333 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$333 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$334 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$334 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$334 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$366 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$366 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$366 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$336 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$336 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$336 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$337 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$337 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$337 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$338 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$338 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$338 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$339 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$339 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$339 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$340 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$340 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$340 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$370 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$370 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$370 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$342 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$342 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$342 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$343 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$343 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$343 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$344 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$344 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$344 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$345 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$345 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$345 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$346 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$346 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$346 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$348 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$348 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$348 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$349 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$349 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$349 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$350 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$350 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$350 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$351 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$351 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$351 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$352 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$352 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$352 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$368 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$368 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$368 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$354 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$354 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$354 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$355 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$355 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$355 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$356 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$356 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$356 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$357 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$357 ($or).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$357 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$358 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$358 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$358 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$367 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$367 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$367 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$360 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$360 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$360 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$361 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$361 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$361 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$362 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$362 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$362 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.$ge$../rtl/pe_compressor.v:65$10 ($ge).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$258 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$258 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:16$258 ($xor).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$13 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$13 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$13 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$14 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$14 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$19 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$19 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$19 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$20 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$20 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$20 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$25 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$25 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$25 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$26 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$26 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$26 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$31 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$31 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$31 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$32 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$32 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$32 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$37 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$37 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$37 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$38 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$38 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$38 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$43 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$43 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$43 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$44 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$44 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$44 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$49 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$49 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$49 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$50 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$50 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$50 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$61 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$61 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$61 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$62 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$62 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$62 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$80 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$80 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$80 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$67 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$67 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$67 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$68 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$68 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$68 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$73 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$73 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$73 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$74 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$74 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$74 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$85 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$85 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$85 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$86 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$86 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$86 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$91 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$91 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$91 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$92 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$92 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$92 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$97 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$97 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$97 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$98 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$98 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$98 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$103 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$103 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$103 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$104 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$104 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$104 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$109 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$109 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$109 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$110 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$110 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$110 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$121 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$121 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$121 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$122 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$122 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$122 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$127 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$127 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$127 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$128 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$128 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$128 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$133 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$133 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$133 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$134 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$134 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$134 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$139 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$139 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$139 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$140 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$140 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$140 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$145 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$145 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$145 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$146 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$146 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$146 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$151 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$151 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$151 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$152 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$152 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$152 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$157 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$157 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$157 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$158 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$158 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$158 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$175 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$175 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$175 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$176 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$176 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$176 ($and).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$181 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$181 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$181 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$182 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$182 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$182 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$187 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$187 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$187 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$188 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$188 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$188 ($and).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$193 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$193 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$193 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$194 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$194 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$194 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$199 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$199 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$199 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$200 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$200 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$200 ($and).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$205 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$205 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$205 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$206 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$206 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$206 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$211 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$211 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$211 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$212 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$212 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$212 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$246 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$217 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$217 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$217 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$218 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$218 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$218 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$223 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$223 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$223 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$224 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$224 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$224 ($and).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$229 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$229 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$229 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$230 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$230 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$230 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$235 ($and).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$235 ($and).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$235 ($and).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$236 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$236 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$236 ($and).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$237 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$241 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$241 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$241 ($and).
+Removed top 1 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$242 ($and).
+Removed top 1 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$242 ($and).
+Removed top 1 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$242 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$260 ($and).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$260 ($and).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$382 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$382 ($xor).
+Removed top 5 bits (of 6) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$381 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$376 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$376 ($xor).
+Removed top 5 bits (of 6) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$375 ($or).
+Removed top 5 bits (of 6) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 5 bits (of 6) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 5 bits (of 6) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$369 ($or).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$178 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$180 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$180 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$180 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$183 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$184 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$184 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$184 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$186 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$186 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$186 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$189 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$190 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$190 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$190 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$192 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$192 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$192 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$195 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$196 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$196 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$196 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$198 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$198 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$198 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$201 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$202 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$202 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$202 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$204 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$204 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$204 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$207 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$208 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$208 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$208 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$210 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$210 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$210 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$213 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$214 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$214 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$214 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$216 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$216 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$216 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$219 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$220 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$220 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$220 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$222 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$222 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$222 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$225 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$226 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$226 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$226 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$228 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$228 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$228 ($xor).
+Removed top 4 bits (of 6) from port A of cell pe_registered.$flatten\core.\s2.$or$../rtl/pe_compressor.v:17$231 ($or).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$232 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$232 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$232 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$234 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$234 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$234 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$238 ($xor).
+Removed top 6 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$238 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:18$238 ($xor).
+Removed top 5 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$240 ($xor).
+Removed top 5 bits (of 6) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$261 ($or).
+Removed top 5 bits (of 6) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$261 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$262 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$262 ($xor).
+Removed top 5 bits (of 6) from port A of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 5 bits (of 6) from port B of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 5 bits (of 6) from port Y of cell pe_registered.$flatten\core.\s1.$or$../rtl/pe_compressor.v:17$363 ($or).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$364 ($xor).
+Removed top 6 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s1.$xor$../rtl/pe_compressor.v:18$364 ($xor).
+Removed top 6 bits (of 7) from port A of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$174 ($xor).
+Removed top 5 bits (of 7) from port B of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$174 ($xor).
+Removed top 5 bits (of 7) from port Y of cell pe_registered.$flatten\core.\s2.$xor$../rtl/pe_compressor.v:16$174 ($xor).
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$259_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$265_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$271_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$277_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$283_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$289_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$295_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$301_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$307_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$313_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$319_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$325_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$331_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$337_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$343_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$349_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$355_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$361_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$367_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$368_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$373_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$374_Y.
+Removed top 6 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$379_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s1.$and$../rtl/pe_compressor.v:17$380_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$13_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s10.$and$../rtl/pe_compressor.v:17$14_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$175_Y.
+Removed top 5 bits (of 7) from wire pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$181_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$182_Y.
+Removed top 5 bits (of 7) from wire pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$187_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s2.$and$../rtl/pe_compressor.v:17$241_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$121_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s3.$and$../rtl/pe_compressor.v:17$146_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$103_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$85_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$86_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s4.$and$../rtl/pe_compressor.v:17$91_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$61_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s5.$and$../rtl/pe_compressor.v:17$62_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$43_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s6.$and$../rtl/pe_compressor.v:17$44_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s7.$and$../rtl/pe_compressor.v:17$31_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s8.$and$../rtl/pe_compressor.v:17$25_Y.
+Removed top 1 bits (of 7) from wire pe_registered.$flatten\core.\s9.$and$../rtl/pe_compressor.v:17$19_Y.
+
+5.11. Executing PEEPOPT pass (run peephole optimizers).
+
+5.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~1 debug messages>
+
+5.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module pe_registered:
+  creating $macc model for $flatten\core.$add$../rtl/pe_compressor.v:63$9 ($add).
+  creating $alu model for $macc $flatten\core.$add$../rtl/pe_compressor.v:63$9.
+  creating $alu model for $flatten\core.$ge$../rtl/pe_compressor.v:65$10 ($ge): new $alu
+  creating $alu cell for $flatten\core.$ge$../rtl/pe_compressor.v:65$10: $auto$alumacc.cc:495:replace_alu$443
+  creating $alu cell for $flatten\core.$add$../rtl/pe_compressor.v:63$9: $auto$alumacc.cc:495:replace_alu$456
+  created 2 $alu and 0 $macc cells.
+
+5.14. Executing SHARE pass (SAT-based resource sharing).
+
+5.15. Executing OPT pass (performing simple optimizations).
+
+5.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.15.16. Finished OPT passes. (There is nothing left to do.)
+
+5.16. Executing MEMORY pass.
+
+5.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.18. Executing OPT pass (performing simple optimizations).
+
+5.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~2147 debug messages>
+
+5.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 0 unused cells and 669 unused wires.
+<suppressed ~1 debug messages>
+
+5.18.5. Finished fast OPT passes.
+
+5.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+5.20. Executing OPT pass (performing simple optimizations).
+
+5.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pe_registered..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pe_registered.
+Performed a total of 0 changes.
+
+5.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+Removed a total of 0 cells.
+
+5.20.6. Executing OPT_SHARE pass.
+
+5.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+
+5.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+
+5.20.10. Finished OPT passes. (There is nothing left to do.)
+
+5.21. Executing TECHMAP pass (map to technology primitives).
+
+5.21.1. Executing Verilog-2005 frontend: /workspace/work/setupsynth/local/usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/work/setupsynth/local/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+5.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$00298f3f8094950cb9a5ff2fda48d0d8bde8806c\_90_alu for cells of type $alu.
+Using template $paramod$d597a1d02e4b78ac244cbe0a6bc64f098a6f19e7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~658 debug messages>
+
+5.22. Executing OPT pass (performing simple optimizations).
+
+5.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pe_registered.
+<suppressed ~69 debug messages>
+
+5.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pe_registered'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+5.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pe_registered..
+Removed 22 unused cells and 71 unused wires.
+<suppressed ~23 debug messages>
+
+5.22.5. Finished fast OPT passes.
+
+5.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pe_registered'. Setting top module to pe_registered.
+
+5.23.1. Analyzing design hierarchy..
+Top module:  \pe_registered
+
+5.23.2. Analyzing design hierarchy..
+Top module:  \pe_registered
+Removed 0 unused modules.
+
+5.24. Printing statistics.
+
+=== pe_registered ===
+
+   Number of wires:                455
+   Number of wire bits:           6907
+   Number of public wires:         353
+   Number of public wire bits:    6388
+   Number of ports:                  4
+   Number of port bits:            130
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                689
+     $_AND_                        181
+     $_DFF_P_                      129
+     $_NOT_                         71
+     $_OR_                          63
+     $_XOR_                        234
+     $scopeinfo                     11
+
+5.25. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+6. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+6.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\pe_registered':
+  mapped 129 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+7. Executing ABC pass (technology mapping using ABC).
+
+7.1. Extracting gate netlist of module `\pe_registered' to `<abc-temp-dir>/input.blif'..
+Extracted 549 gates and 677 wires to a netlist network with 128 inputs and 1 outputs.
+
+7.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/work/setupsynth/sky130hd.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.11 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/workspace/work/setupsynth/sky130hd.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.16 sec
+ABC: Memory =   19.81 MB. Time =     0.16 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+7.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       42
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       67
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_1 cells:       25
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       59
+ABC RESULTS:   sky130_fd_sc_hd__xor3_1 cells:       15
+ABC RESULTS:        internal signals:      548
+ABC RESULTS:           input signals:      128
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8. Executing HILOMAP pass (mapping to constant drivers).
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module pe_registered...
+Found and reported 0 problems.
+
+10. Printing statistics.
+
+=== pe_registered ===
+
+   Number of wires:                887
+   Number of wire bits:           7339
+   Number of public wires:         353
+   Number of public wire bits:    6388
+   Number of ports:                  4
+   Number of port bits:            130
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                444
+     $scopeinfo                     11
+     sky130_fd_sc_hd__a211o_1        1
+     sky130_fd_sc_hd__a211oi_1       3
+     sky130_fd_sc_hd__a21oi_1        5
+     sky130_fd_sc_hd__a22oi_1        1
+     sky130_fd_sc_hd__a31oi_1        2
+     sky130_fd_sc_hd__and2_0         3
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__and3b_1        1
+     sky130_fd_sc_hd__clkinv_1      10
+     sky130_fd_sc_hd__conb_1         1
+     sky130_fd_sc_hd__dfxtp_1      129
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      1
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      8
+     sky130_fd_sc_hd__maj3_1        42
+     sky130_fd_sc_hd__mux2_1         1
+     sky130_fd_sc_hd__nand2_1       22
+     sky130_fd_sc_hd__nand2b_1       2
+     sky130_fd_sc_hd__nand3_1        2
+     sky130_fd_sc_hd__nand3b_1       2
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nor2_1        15
+     sky130_fd_sc_hd__nor2b_1        5
+     sky130_fd_sc_hd__nor3_1         3
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o21ai_0        3
+     sky130_fd_sc_hd__o22ai_1        1
+     sky130_fd_sc_hd__o31ai_1        1
+     sky130_fd_sc_hd__xnor2_1       67
+     sky130_fd_sc_hd__xnor3_1       25
+     sky130_fd_sc_hd__xor2_1        59
+     sky130_fd_sc_hd__xor3_1        15
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\pe_registered': 5514.038400
+     of which used for sequential elements: 2582.476800 (46.83%)
+
+11. Executing Verilog backend.
+Dumping module `\pe_registered'.
+
+End of script. Logfile hash: 9fd778ba11, CPU: user 0.57s system 0.07s, MEM: 44.77 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 39% 1x abc (0 sec), 10% 2x read_liberty (0 sec), ...

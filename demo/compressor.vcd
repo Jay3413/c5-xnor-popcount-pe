@@ -1,0 +1,83 @@
+$date
+	Tue Dec  1 16:12:17 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module boundary_tb $end
+$var reg 1 ! clk $end
+$upscope $end
+$scope module boundary_tb $end
+$var reg 64 " x [63:0] $end
+$upscope $end
+$scope module boundary_tb $end
+$var reg 64 # w [63:0] $end
+$upscope $end
+$scope module boundary_tb $end
+$var reg 7 $ p [6:0] $end
+$upscope $end
+$scope module boundary_tb $end
+$var wire 1 % y $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x%
+b0 $
+b1111111111111111111111111111111111111111111111111111111111111111 #
+b0 "
+0!
+$end
+#5000
+1!
+#10000
+b1111111111111111111111111111111 "
+b11111 $
+0!
+#15000
+0%
+1!
+#20000
+b11111111111111111111111111111111 "
+b100000 $
+0!
+#25000
+1!
+#30000
+b111111111111111111111111111111111 "
+b100001 $
+0!
+#35000
+1!
+#40000
+b1111111111111111111111111111111111 "
+b100010 $
+0!
+#45000
+1%
+1!
+#50000
+b1111111111111111111111111111111111111111111111111111111111111111 "
+b1000000 $
+0!
+#55000
+1!
+#60000
+b11111111111111111111111111111111 "
+b100000 $
+0!
+#65000
+1!
+#70000
+0!
+#75000
+0%
+1!
+#80000
+0!

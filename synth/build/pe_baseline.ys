@@ -1,0 +1,8 @@
+read_liberty -lib -ignore_miss_func "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog ../rtl/pe_baseline.v
+hierarchy -check -top pe_baseline
+synth -top pe_baseline -flatten -noabc
+abc -liberty "/workspace/work/setupsynth/sky130hd.lib"
+check -assert
+tee -o build/pe_baseline.stat stat -liberty "/workspace/work/setupsynth/sky130hd.lib"
+write_verilog -noattr build/pe_baseline.mapped.v

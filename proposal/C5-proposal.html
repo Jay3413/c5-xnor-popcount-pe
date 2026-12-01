@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>C5 期末專題提案｜64 位元二值神經網路處理單元</title>
+<style>
+@page{size:A4;margin:16mm 18mm 14mm}*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans CJK TC",sans-serif;color:#172f39;font-size:10.6pt;line-height:1.55}section{break-after:page}section:last-child{break-after:auto}header{font-size:9pt;letter-spacing:.6px;color:#1f6268;padding-bottom:7px;border-bottom:1.3px solid #327b7c}h1,h2,h3,p{margin:0}h1{font:700 26pt/1.32 "Noto Serif CJK TC",serif;letter-spacing:-.6px;margin:17px 0 9px}h2{font-size:15pt;color:#1a535a;margin:16px 0 5px}h3{font:700 20pt/1.4 "Noto Serif CJK TC",serif;margin:15px 0 6px}table{width:100%;border-collapse:collapse;font-size:10pt}th,td{vertical-align:top;text-align:left;padding:6px 8px;border-bottom:1px solid #d4dddf}th{background:#eaf1f1;color:#214e54}td:first-child{white-space:nowrap}.eq{background:#f0f5f4;border-left:3px solid #458487;padding:9px 12px;margin:8px 0}.fine{font-size:9pt;color:#435861}.refs{font-size:9pt;line-height:1.44}.refs p+p{margin-top:5px}a{color:#205b63;text-decoration:none}b{font-weight:700}
+</style>
+<section><header>CS378 / IN320　CMOS VLSI 期末專題提案　·　C5</header>
+<h1>64 位元二值神經網路處理單元</h1>
+<p>在相同的 SKY130 實作條件下，探討壓縮器樹與門檻折疊對單一處理單元（PE）延遲、面積及每次內積能量的影響。</p>
+<h2>研究問題與範圍</h2>
+<p>XNOR-Net [1] 以位元運算估算二值向量內積。XNOR Neural Engine [2] 展示如何把這類運算整合到硬體推論引擎。本專題取出一個 64 維內積與二值啟用單元。基準版以串接加法計數，再計算固定的批次正規化（BN）仿射式。其可能限制是長加法路徑，以及輸出只需一個判定位元卻仍做完整仿射運算。</p>
+<h2>數值規格</h2>
+<p>輸入 x、w 各 64 位元。位元 1 代表 +1，0 代表 −1。令 p 為兩向量中相同位元的數量，則相同的每一對貢獻 +1，相異的一對貢獻 −1。</p>
+<div class="eq"><b>匹配數</b>　p = popcount(XNOR(x, w))，範圍 0 至 64<br><b>內積與啟用</b>　d = 2p − 64，g = 3d − 6，y = 1 當且僅當 g ≥ 0</div>
+<p>3 和 −6 是本實驗自訂的推論期固定仿射係數。代入後 g = 6p − 198，因此 p ≥ 33 即輸出 1。p = 32、33、34 對應 g = −6、0、6，輸出依序為 0、1、1。這也固定了等於門檻時的判定。</p>
+<h2>比較架構</h2>
+<table><tr><th>版本</th><th>由輸入到輸出的資料路徑</th></tr><tr><td>基準版</td><td>64 路 XNOR → 逐位加法鏈（7 位元計數）→ 有號內積與顯式仿射運算 → 符號判定。</td></tr><tr><td>改良版</td><td>64 路 XNOR → 多層平行 3:2 壓縮器 → 最後一個進位傳播加法器 → 與常數 33 比較。</td></tr></table>
+<p class="fine" style="margin-top:7px">兩版採相同輸入、輸出暫存器。每拍可接受一對向量，輸入在時脈邊緣取樣，結果在下一個邊緣寫入輸出。合成器可能重排加法或化簡常數，最終以映射後電路的資料路徑說明結果。</p>
+</section>
+<section><header>CS378 / IN320　C5　·　實驗方法與驗收</header>
+<h3>驗證、量測與三週時程</h3>
+<h2>功能與覆蓋率</h2>
+<p>Python 參考層直接將兩個向量展開為 ±1，逐項乘加，再做仿射與符號判定。自我檢查測試平台以同一批輸入比對兩個 RTL。初版每個版本均通過 3,088 筆向量，包括 65 種匹配數各 16 種位置排列、1,024 筆隨機向量，以及 128 筆輸入 × 8 個通道的參考層輸出。驗收指標為逐位不一致數與全部 65 種匹配數的覆蓋率。</p>
+<h2>ASIC 實驗與評估</h2>
+<p>兩版使用相同 SKY130 標準元件庫、製程角落、電壓、溫度、時脈目標、I/O 約束及激勵。完成合成、靜態時序分析、放置、時脈樹、繞線、DRC／LVS 與寄生萃取。以繞線後時序、面積與相同向量產生的 VCD／SAIF 活動資料比較功耗。記錄時序裕量、最長路徑、標準元件面積與切換活動覆蓋率。</p>
+<p style="margin-top:5px">操作口徑固定為一次 64 維內積含 64 次二值 MAC，每次 MAC 計 2 ops。持續每拍接受一筆時，若時脈為 f GHz，等效吞吐量為 128f GOPS。另列每秒內積數，並用量測窗內總能量除以有效結果數，報告 pJ／內積及 fJ／op。以數個時脈約束繪製能量與達成吞吐量的取捨圖。</p>
+<h2>里程碑與評分證據</h2>
+<table><tr><th>期限</th><th>交付與驗收</th></tr><tr><td>第 1 週</td><td>第 3 天繳規格與提案。保留基準 RTL、參考層、固定亂數種子和邊界測試紀錄。</td></tr><tr><td>第 2 週</td><td>完成改良 RTL、兩版等價測試與首次合成。比較映射後邏輯、面積及關鍵路徑。</td></tr><tr><td>第 3 週</td><td>完成繞線後分析與規則檢查。第 19 天凍結數據，整理對照表、取捨圖、10 分鐘展示和 6–10 頁 IEEE 格式報告。</td></tr></table>
+<p class="fine" style="margin-top:6px">實作、功能驗證與效能評估合計占 60%。以兩份可重跑實作、逐位比對紀錄和同條件實測數據作為主要證據。</p>
+<h2>參考文獻</h2>
+<div class="refs"><p>[1] M. Rastegari et al., “XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks,” ECCV, 2016. <a href="https://doi.org/10.1007/978-3-319-46493-0_32">doi.org/10.1007/978-3-319-46493-0_32</a></p>
+<p>[2] F. Conti, P. D. Schiavone, and L. Benini, “XNOR Neural Engine: A Hardware Accelerator IP for 21.6-fJ/op Binary Neural Network Inference,” IEEE TCAD, 2018. <a href="https://doi.org/10.1109/TCAD.2018.2857019">doi.org/10.1109/TCAD.2018.2857019</a></p></div>
+</section></html>

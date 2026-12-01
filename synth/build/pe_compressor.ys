@@ -1,0 +1,8 @@
+read_liberty -lib -ignore_miss_func "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog ../rtl/pe_compressor.v
+hierarchy -check -top pe_compressor
+synth -top pe_compressor -flatten -noabc
+abc -liberty "/workspace/work/setupsynth/sky130hd.lib"
+check -assert
+tee -o build/pe_compressor.stat stat -liberty "/workspace/work/setupsynth/sky130hd.lib"
+write_verilog -noattr build/pe_compressor.mapped.v

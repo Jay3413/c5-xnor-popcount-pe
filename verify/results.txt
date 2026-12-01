@@ -1,0 +1,3 @@
+Python reference passed: 3088 vectors, 65/65 counts; includes 128 layer inputs x 8 output channels.
+RTL passed: 3088 vectors per design
+/workspace/work/C5/verify/tb.sv:28: $finish called at 3088000 (1ps)

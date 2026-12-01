@@ -1,0 +1,12 @@
+read_liberty -ignore_miss_func "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog "/workspace/work/C5/signoff/../physical/build/compressor/mapped.v"
+rename pe_registered mapped
+read_verilog "/workspace/work/C5/signoff/../physical/build/compressor/routed.v"
+rename pe_registered routed
+read_verilog "/workspace/work/C5/signoff/mapped_miter.v"
+hierarchy -check -top mapped_miter
+proc
+flatten
+opt -full
+check -assert
+sat -verify -seq 3 -prove-skip 2 -prove match 1 -timeout 90

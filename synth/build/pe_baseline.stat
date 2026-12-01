@@ -1,0 +1,42 @@
+
+7. Printing statistics.
+
+=== pe_baseline ===
+
+   Number of wires:                587
+   Number of wire bits:           1265
+   Number of public wires:          12
+   Number of public wire bits:     249
+   Number of ports:                  3
+   Number of port bits:            129
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                243
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21o_1         1
+     sky130_fd_sc_hd__a21oi_1        3
+     sky130_fd_sc_hd__a31oi_1        1
+     sky130_fd_sc_hd__and2_0         3
+     sky130_fd_sc_hd__and3_1         1
+     sky130_fd_sc_hd__clkinv_1      17
+     sky130_fd_sc_hd__lpflow_inputiso1p_1      1
+     sky130_fd_sc_hd__lpflow_isobufsrc_1      2
+     sky130_fd_sc_hd__maj3_1        46
+     sky130_fd_sc_hd__mux2_1         1
+     sky130_fd_sc_hd__nand2_1       14
+     sky130_fd_sc_hd__nand2b_1       3
+     sky130_fd_sc_hd__nand3_1        2
+     sky130_fd_sc_hd__nor2_1         9
+     sky130_fd_sc_hd__o21ai_0        4
+     sky130_fd_sc_hd__o221ai_1       1
+     sky130_fd_sc_hd__o22ai_1        1
+     sky130_fd_sc_hd__or3_1          1
+     sky130_fd_sc_hd__xnor2_1       54
+     sky130_fd_sc_hd__xnor3_1       24
+     sky130_fd_sc_hd__xor2_1        28
+     sky130_fd_sc_hd__xor3_1        25
+
+   Chip area for module '\pe_baseline': 2625.017600
+     of which used for sequential elements: 0.000000 (0.00%)
+

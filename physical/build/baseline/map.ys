@@ -1,0 +1,10 @@
+read_liberty -lib -ignore_miss_func "/workspace/work/setupsynth/sky130hd.lib"
+read_verilog  ../rtl/pe_baseline.v ../asic/pe_registered.v
+hierarchy -check -top pe_registered
+synth -top pe_registered -flatten -noabc
+dfflibmap -liberty "/workspace/work/setupsynth/sky130hd.lib"
+abc -liberty "/workspace/work/setupsynth/sky130hd.lib"
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+check -assert
+tee -o build/baseline/area.stat stat -liberty "/workspace/work/setupsynth/sky130hd.lib"
+write_verilog -noattr -noexpr -nohex -simple-lhs build/baseline/mapped.v
